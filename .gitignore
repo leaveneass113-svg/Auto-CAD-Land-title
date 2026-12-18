@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.bak
+plot.log
+tools/build/test_out/
+tools/build/qa_shots/
+tools/build/*_backup.html
+20261124_171232.jpg
+3333_0.jpg
